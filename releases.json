@@ -1,0 +1,281 @@
+[
+  {
+    "model": "GLM-5.4",
+    "vendor": "Z.ai (Zhipu AI)",
+    "date": "2026-12-23",
+    "category": "Open weights",
+    "availability": "Downloadable weights",
+    "source": "https://huggingface.co/zai-org/GLM-5.4",
+    "use": "Test long engineering tasks"
+  },
+  {
+    "model": "Kimi K3.2 Flash",
+    "vendor": "Moonshot AI",
+    "date": "2026-12-22",
+    "category": "Reasoning",
+    "availability": "Moonshot API",
+    "source": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "use": "Compare fast document extraction"
+  },
+  {
+    "model": "Claude Opus 5.6",
+    "vendor": "Anthropic",
+    "date": "2026-12-21",
+    "category": "Reasoning",
+    "availability": "Claude API and paid plans",
+    "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "use": "Review code and multi-step work"
+  },
+  {
+    "model": "Claude Sonnet 5.6",
+    "vendor": "Anthropic",
+    "date": "2026-12-21",
+    "category": "Reasoning",
+    "availability": "Claude API and paid plans",
+    "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "use": "Review code and multi-step work"
+  },
+  {
+    "model": "GPT-Ada",
+    "vendor": "OpenAI",
+    "date": "2026-12-21",
+    "category": "Reasoning",
+    "availability": "Voyager, limited access",
+    "source": "https://openai.com/index/voyager/",
+    "use": "Evaluate large engineering projects"
+  },
+  {
+    "date": "2026-12-18",
+    "model": "GPT-Live-1.2",
+    "vendor": "OpenAI",
+    "category": "Voice",
+    "availability": "Paid app rollout",
+    "use": "Screen walkthroughs",
+    "source": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+    "model": "Gemini Helium",
+    "vendor": "Google",
+    "date": "2026-12-18",
+    "category": "Reasoning",
+    "availability": "Gemini API rollout",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "use": "Test high-volume agent tasks"
+  },
+  {
+    "model": "Muse Glimmer 1.5 (30B)",
+    "vendor": "Meta",
+    "date": "2026-12-18",
+    "category": "Open weights",
+    "availability": "Downloadable weights",
+    "source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+    "use": "Evaluate local visual understanding"
+  },
+  {
+    "model": "Nemotron-Labs Cascade-3 (30B-A3B)",
+    "vendor": "NVIDIA",
+    "date": "2026-12-18",
+    "category": "Open weights",
+    "availability": "Downloadable weights",
+    "source": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+    "use": "Check local coding tasks"
+  },
+  {
+    "model": "Mistral 5 Nano Preview (NemoChonk-Nano-95B-A7B-Preview)",
+    "vendor": "Mistral AI",
+    "date": "2026-12-17",
+    "category": "Open weights",
+    "availability": "Downloadable weights",
+    "source": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "use": "Evaluate long reasoning prompts"
+  },
+  {
+    "date": "2026-12-16",
+    "model": "Jev 1.16",
+    "vendor": "TypeSafe",
+    "category": "Decision",
+    "availability": "Hosted API",
+    "use": "Classify short replies",
+    "source": "https://typesafe.ai/blog/jev-1-16"
+  },
+  {
+    "date": "2026-12-15",
+    "model": "Gemini Decision 2",
+    "vendor": "Google",
+    "category": "Decision",
+    "availability": "Decisions API",
+    "use": "Compare uncertain document routing",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+    "model": "DeepSeek-V4.1-Flash-1214",
+    "vendor": "DeepSeek",
+    "date": "2026-12-14",
+    "category": "Open weights",
+    "availability": "Downloadable weights",
+    "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "use": "Test parallel tool calls"
+  },
+  {
+    "model": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "date": "2026-12-11",
+    "category": "Reasoning",
+    "availability": "API and staged app rollout",
+    "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "use": "Compare reasoning across sources"
+  },
+  {
+    "date": "2026-12-08",
+    "model": "Nano Banana 3",
+    "vendor": "Google",
+    "category": "Visual",
+    "availability": "Gemini app, API and Flow",
+    "use": "Generate consistent layered artwork",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  {
+    "model": "Qwen4-35B-A3B",
+    "vendor": "Alibaba (Qwen)",
+    "date": "2026-12-04",
+    "category": "Open weights",
+    "availability": "Downloadable weights",
+    "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "use": "Test local visual analysis"
+  },
+  {
+    "date": "2026-12-03",
+    "model": "PaddleOCR-VL-1.8",
+    "vendor": "PaddlePaddle",
+    "category": "Documents",
+    "availability": "Downloadable weights",
+    "use": "Extract scanned tables",
+    "source": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/README.md"
+  },
+  {
+    "date": "2026-12-03",
+    "model": "SOV-Omni-1-Mini",
+    "vendor": "Salesforce",
+    "category": "Voice",
+    "availability": "Open weights",
+    "use": "Classify voicemail intent",
+    "source": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Gemini 4 Live",
+    "vendor": "Google",
+    "category": "Voice",
+    "availability": "Live API preview",
+    "use": "Test conversational timing",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+    "date": "2026-12-02",
+    "model": "Gemini 4 Live Translate",
+    "vendor": "Google",
+    "category": "Voice",
+    "availability": "Live API rollout",
+    "use": "Translate names and numbers",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+    "model": "Inkling 2 Mini",
+    "vendor": "Thinking Machines Lab",
+    "date": "2026-11-20",
+    "category": "Open weights",
+    "availability": "Downloadable weights",
+    "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "use": "Measure local reasoning"
+  },
+  {
+    "date": "2026-11-18",
+    "model": "Genie 4",
+    "vendor": "Google",
+    "category": "Visual",
+    "availability": "Project Genie, eligible Ultra users",
+    "use": "Explore camera paths",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+  },
+  {
+    "model": "Gemini 4 Neon",
+    "vendor": "Google",
+    "date": "2026-11-18",
+    "category": "Reasoning",
+    "availability": "Paid Gemini API",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "use": "Review long files"
+  },
+  {
+    "model": "GPT-6.2 Astra",
+    "vendor": "OpenAI",
+    "date": "2026-11-17",
+    "category": "Reasoning",
+    "availability": "API and eligible plans",
+    "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "use": "Test complex coding tasks"
+  },
+  {
+    "model": "GPT-6.2 Sol",
+    "vendor": "OpenAI",
+    "date": "2026-11-17",
+    "category": "Reasoning",
+    "availability": "API and eligible plans",
+    "source": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "use": "Compare routine coding"
+  },
+  {
+    "model": "Gemini 4 Hydrogen",
+    "vendor": "Google",
+    "date": "2026-11-12",
+    "category": "Reasoning",
+    "availability": "Gemini API rollout",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/",
+    "use": "Test fast agent workflows"
+  },
+  {
+    "date": "2026-11-11",
+    "model": "Gemini Decision 1",
+    "vendor": "Google",
+    "category": "Decision",
+    "availability": "Gemini API",
+    "use": "Classify multimodal inputs",
+    "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+  },
+  {
+    "date": "2026-11-10",
+    "model": "Scribe v3",
+    "vendor": "ElevenLabs",
+    "category": "Voice",
+    "availability": "ElevenAPI",
+    "use": "Attribute speakers",
+    "source": "https://elevenlabs.io/blog/scribe-v3"
+  },
+  {
+    "model": "Gemini 4 Carbon",
+    "vendor": "Google",
+    "date": "2026-11-10",
+    "category": "Reasoning",
+    "availability": "Paid Gemini API",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+    "use": "Evaluate multi-step projects"
+  },
+  {
+    "model": "Claude Fable 5.2",
+    "vendor": "Anthropic",
+    "date": "2026-11-09",
+    "category": "Reasoning",
+    "availability": "Claude API and paid plans",
+    "source": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "use": "Test extended research"
+  },
+  {
+    "model": "Claude Mythos 5.2",
+    "vendor": "Anthropic",
+    "date": "2026-11-09",
+    "category": "Reasoning",
+    "availability": "Vetted organizations",
+    "source": "https://www.anthropic.com/news/claude-fable-and-mythos-5-2",
+    "use": "Research restricted use cases"
+  }
+]
