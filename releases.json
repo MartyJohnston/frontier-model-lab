@@ -1,5 +1,14 @@
 [
   {
+    "model": "Arka 1.3 Max",
+    "vendor": "BuildItOmi",
+    "date": "2026-12-31",
+    "category": "Reasoning",
+    "availability": "Arka API",
+    "source": "https://builditomi.com/news/arka-1-3-max",
+    "use": "Test tool calls and speech input"
+  },
+  {
     "model": "GLM-5.4",
     "vendor": "Z.ai (Zhipu AI)",
     "date": "2026-12-23",
